@@ -1,9 +1,9 @@
 {
   "items": [
     {
-      "slug": "ping-chen-chang",
       "name_zh": "張秉宸",
       "name_en": "Ping-Chen Chang",
+      "slug": "ping-chen-chang",
       "role": "pi",
       "title_zh": "教授",
       "title_en": "Professor",
@@ -18,9 +18,9 @@
       "awards": ""
     },
     {
-      "slug": "wen-hui-kuo",
       "name_zh": "郭玟慧",
       "name_en": "Wen-Hui Kuo",
+      "slug": "wen-hui-kuo",
       "role": "phd",
       "title_zh": "博士班",
       "title_en": "",
@@ -30,65 +30,65 @@
       "research_zh": "Monte Carlo simulation\nStochastic network reliability\nProject reliability\nAgent-based modeling and simulation",
       "research_en": "",
       "journal": "1. **Wen-Hui Kuo**, Yeh, C.-Y. and Ping-Chen Chang,  \n“A reliability evaluation framework for stochastic-flow hybrid production networks with automatic and manual production lines”, *International Journal of Reliability, Quality and Safety Engineering* (2026).",
-      "conference": "1. **Wen-Hui Kuo** and Ping-Chen Chang,  \n“Simulation-based reliability evaluation of complex information system project networks”, Proceedings of The International Conference for Production Research Asia Pacific Region 2025, Hong Kong, China (June 18-20, 2025).\n2. **Wen-Hui Kuo**, Ding-Hsiang Huang and Ping-Chen Chang,  \n“Simulation-based reliability and conditional evaluation of subprojects under time and budget constraints”, Proceedings of The 25th Asia-Pacific Industrial Engineering and Management Systems Conference 2025, Hangzhou, China (Nov 7-11, 2025).\n3. **Wen-Hui Kuo** and Ping-Chen Chang,  \n“A rule-based agent framework for routing in stochastic-flow networks”, Proceedings of The 12th Asia-Pacific International Conference on Advanced Reliability and Maintenance Modeling, Singapore (July 1-4, 2026).\n4. **Wen-Hui Kuo** and Ping-Chen Chang,  \n“Agent-based analysis of network reliability in stochastic flow networks for e-commerce logistics”, Proceedings of The International Society of Science and Applied Technologies 2026, Atlanta, USA (August 5-7, 2026).",
+      "conference": "1. **Wen-Hui Kuo** and Ping-Chen Chang,  \n“Simulation-based reliability evaluation of complex information system project networks”, Proceedings of The International Conference for Production Research Asia Pacific Region 2025, Hong Kong, China (June 18-20, 2025).\n2. **Wen-Hui Kuo**, Ding-Hsiang Huang and Ping-Chen Chang,  \n“Simulation-based reliability and conditional evaluation of subprojects under time and budget constraints”, Proceedings of The 25th Asia-Pacific Industrial Engineering and Management Systems Conference 2025, Hangzhou, China (Nov 7-11, 2025).\n3. **Wen-Hui Kuo** and Ping-Chen Chang,  \n“A rule-based agent framework for routing in stochastic-flow networks”, Proceedings of The 12th Asia-Pacific International Conference on Advanced Reliability and Maintenance Modeling, Singapore (July 1-4, 2026).\n4. **Wen-Hui Kuo** and Ping-Chen Chang,  \n“Agent-based analysis of network reliability in stochastic flow networks for e-commerce logistics”, Proceedings of The International Society of Science and Applied Technologies 2026, Atlanta, USA (August 5-7, 2026).\n5. **Wen-Hui Kuo**, Chen-Yi Liu and Ping-Chen Chang,\n“An Agent-Based Simulation Dashboard for System Reliability Analysis of Stochastic-Flow Networks with Different Routing Rules“, Proceedings of 2026 Chinese Institute of Industrial Engineers Annual Conference(Nov 14, 2026).\n6. **Wen-Hui Kuo** and Ping-Chen Chang,\n“A Multi-Agent Decision-Making Approach for Reliability Evaluation of Stochastic Flow Logistics Networks“ Proceedings of The Asia-Pacific Industrial Engineering and Management Systems Conference 2026, Busan, South Korea (Nov 30, 2026).",
       "thesis": "",
       "awards": "- 2025 ICPR-APR 榮獲「Outstanding Paper Awards」\n- 2025 CIIE 榮獲「最佳論文獎」"
     },
     {
-      "slug": "t114378013",
       "name_zh": "楊博堯",
       "name_en": "",
+      "slug": "t114378013",
       "role": "master",
       "title_zh": "碩士班",
       "title_en": "",
       "year": "114學年度",
       "email": "t114378013@ntut.edu.tw",
       "photo": "/images/members/t114378013.jpg",
-      "research_zh": "",
+      "research_zh": "Multi-agent system\nLarge Language model \nMultistate supply chain networks\nResilience",
       "research_en": "",
       "journal": "",
-      "conference": "",
+      "conference": "1. **Po-Yao Yang** and Ping-Chen Chang,\n“A Multi-Agent Decision Framework for Recovery Resource Allocation in Multistate Supply Chain Networks“ Proceedings of The Asia-Pacific Industrial Engineering and Management Systems Conference 2026, Busan, South Korea (Nov 30, 2026).",
       "thesis": "",
       "awards": ""
     },
     {
-      "slug": "chen-yi-liu",
       "name_zh": "劉承宜",
       "name_en": "Chen-Yi Liu",
+      "slug": "chen-yi-liu",
       "role": "master",
       "title_zh": "碩士班",
       "title_en": "",
       "year": "114學年度",
       "email": "t114378051@ntut.edu.tw",
       "photo": "/images/members/chen-yi-liu.jpg",
-      "research_zh": "",
+      "research_zh": "System reliability\nAgent-based simulation",
       "research_en": "",
       "journal": "",
-      "conference": "1. Chen-Yi Liu and Ping-Chen Chang,  \n“Learning-Based Purchasing in Scenario-Driven Supply Chain Networks”, Proceedings of The 12th Asia-Pacific International Conference on Advanced Reliability and Maintenance Modeling, Singapore (July 1-4, 2026).",
+      "conference": "1. Chen-Yi Liu and Ping-Chen Chang,  \n“Learning-Based Purchasing in Scenario-Driven Supply Chain Networks”, Proceedings of The 12th Asia-Pacific International Conference on Advanced Reliability and Maintenance Modeling, Singapore (July 1-4, 2026).\n2. Wen-Hui Kuo, **Chen-Yi Liu** and Ping-Chen Chang,\n“An Agent-Based Simulation Dashboard for System Reliability Analysis of Stochastic-Flow Networks with Different Routing Rules”, Proceedings of 2026 Chinese Institute of Industrial Engineers Annual Conference(Nov 14, 2026).",
       "thesis": "",
       "awards": "- 2026 APARM 榮獲該場次「Best oral presentation」"
     },
     {
-      "slug": "t114378069",
       "name_zh": "吳雯心",
       "name_en": "",
+      "slug": "t114378069",
       "role": "master",
       "title_zh": "碩士班",
       "title_en": "",
       "year": "114學年度",
       "email": "t114378069@ntut.edu.tw",
       "photo": "/images/members/t114378069.jpg",
-      "research_zh": "",
+      "research_zh": "Multi-state manufacturing flow network\nResilience\nLarge Language model \nRecovery strategy",
       "research_en": "",
       "journal": "",
-      "conference": "",
+      "conference": "1. **Wen-Hsin Wu** and Ping-Chen Chang, \n“Recovery Strategies for Multi-State Manufacturing Networks using Large Language Models”, Proceedings of International Symposium on Quality Management (Nov 7, 2026).\n2. Cheng-Ta Yeh, **Wen-Hsin Wu** and Ping-Chen Chang, \n“A Simulation Framework for Resilience Analysis of Multi-State Manufacturing Flow Networks”, Proceedings of The Asia-Pacific Industrial Engineering and Management Systems Conference 2026, Busan, South Korea (Nov 30, 2026).",
       "thesis": "",
       "awards": ""
     },
     {
-      "slug": "jhih-ting-wu",
       "name_zh": "吳致廷",
       "name_en": "Jhih-Ting Wu",
+      "slug": "jhih-ting-wu",
       "role": "alumni",
       "title_zh": "碩士班",
       "title_en": "",
@@ -103,9 +103,9 @@
       "awards": ""
     },
     {
-      "slug": "yen-yu-chen",
       "name_zh": "陳沿佑",
       "name_en": "Yen-Yu Chen",
+      "slug": "yen-yu-chen",
       "role": "alumni",
       "title_zh": "碩士班",
       "title_en": "",
@@ -120,9 +120,9 @@
       "awards": "- 2026 ICIEA 榮獲該場次「Best oral presentation」"
     },
     {
-      "slug": "yun-chen-tsai",
       "name_zh": "蔡昀宸",
       "name_en": "Yun-Chen Tsai",
+      "slug": "yun-chen-tsai",
       "role": "alumni",
       "title_zh": "碩士班",
       "title_en": "",
@@ -137,9 +137,9 @@
       "awards": ""
     },
     {
-      "slug": "yu-ju-hsu",
       "name_zh": "徐侑汝",
       "name_en": "Yu-Ju Hsu",
+      "slug": "yu-ju-hsu",
       "role": "alumni",
       "title_zh": "碩士班",
       "title_en": "",
@@ -154,9 +154,9 @@
       "awards": ""
     },
     {
-      "slug": "yi-cheng-ciou",
       "name_zh": "邱奕晟",
       "name_en": "Yi-Cheng Ciou",
+      "slug": "yi-cheng-ciou",
       "role": "alumni",
       "title_zh": "碩士班",
       "title_en": "",
@@ -171,9 +171,9 @@
       "awards": "- 2025台灣作業研究學會碩博士論文競賽榮獲「優勝」"
     },
     {
-      "slug": "chen-yu-yeh",
       "name_zh": "葉宸羽",
       "name_en": "Chen-Yu Yeh",
+      "slug": "chen-yu-yeh",
       "role": "alumni",
       "title_zh": "碩士班",
       "title_en": "",
@@ -188,9 +188,9 @@
       "awards": "- 2025台灣作業研究學會碩博士論文競賽榮獲「佳作」"
     },
     {
-      "slug": "yun-shan-wang",
       "name_zh": "王筠姍",
       "name_en": "Yun-Shan Wang",
+      "slug": "yun-shan-wang",
       "role": "alumni",
       "title_zh": "碩士班",
       "title_en": "",
@@ -205,9 +205,9 @@
       "awards": ""
     },
     {
-      "slug": "xin-ru-wang",
       "name_zh": "王心如",
       "name_en": "Xin-Ru Wang",
+      "slug": "xin-ru-wang",
       "role": "alumni",
       "title_zh": "碩士班",
       "title_en": "",
@@ -222,9 +222,9 @@
       "awards": ""
     },
     {
-      "slug": "t112370208",
       "name_zh": "張羽瑄",
       "name_en": "",
+      "slug": "t112370208",
       "role": "undergrad",
       "title_zh": "專題生",
       "title_en": "",
@@ -239,9 +239,9 @@
       "awards": ""
     },
     {
-      "slug": "t112370210",
       "name_zh": "朱庭寬",
       "name_en": "",
+      "slug": "t112370210",
       "role": "undergrad",
       "title_zh": "專題生",
       "title_en": "",
@@ -256,9 +256,9 @@
       "awards": ""
     },
     {
-      "slug": "t112370222",
       "name_zh": "陳宥臻",
       "name_en": "",
+      "slug": "t112370222",
       "role": "undergrad",
       "title_zh": "專題生",
       "title_en": "",
@@ -273,9 +273,9 @@
       "awards": ""
     },
     {
-      "slug": "t112370223",
       "name_zh": "徐依彣",
       "name_en": "",
+      "slug": "t112370223",
       "role": "undergrad",
       "title_zh": "專題生",
       "title_en": "",
@@ -290,9 +290,9 @@
       "awards": ""
     },
     {
-      "slug": "t112370205",
       "name_zh": "王曼瑩",
       "name_en": "",
+      "slug": "t112370205",
       "role": "undergrad",
       "title_zh": "專題生",
       "title_en": "",
@@ -307,9 +307,9 @@
       "awards": ""
     },
     {
-      "slug": "t112370207",
       "name_zh": "吳奕均",
       "name_en": "",
+      "slug": "t112370207",
       "role": "undergrad",
       "title_zh": "專題生",
       "title_en": "",
@@ -324,9 +324,9 @@
       "awards": ""
     },
     {
-      "slug": "t112370217",
       "name_zh": "陳彥慈",
       "name_en": "",
+      "slug": "t112370217",
       "role": "undergrad",
       "title_zh": "專題生",
       "title_en": "",
@@ -341,9 +341,9 @@
       "awards": ""
     },
     {
-      "slug": "t111370202",
       "name_zh": "蕭羽心",
       "name_en": "",
+      "slug": "t111370202",
       "role": "undergrad",
       "title_zh": "專題生",
       "title_en": "",
@@ -358,9 +358,9 @@
       "awards": ""
     },
     {
-      "slug": "t111370204",
       "name_zh": "陳筱棠",
       "name_en": "",
+      "slug": "t111370204",
       "role": "undergrad",
       "title_zh": "專題生",
       "title_en": "",
@@ -375,9 +375,9 @@
       "awards": ""
     },
     {
-      "slug": "t111370208",
       "name_zh": "葉朕瑋",
       "name_en": "",
+      "slug": "t111370208",
       "role": "undergrad",
       "title_zh": "專題生",
       "title_en": "",
@@ -392,9 +392,9 @@
       "awards": ""
     },
     {
-      "slug": "t111370238",
       "name_zh": "陳俊瑋",
       "name_en": "",
+      "slug": "t111370238",
       "role": "undergrad",
       "title_zh": "專題生",
       "title_en": "",
@@ -409,9 +409,9 @@
       "awards": ""
     },
     {
-      "slug": "t110370737",
       "name_zh": "謝昕洋",
       "name_en": "",
+      "slug": "t110370737",
       "role": "undergrad",
       "title_zh": "專題生",
       "title_en": "",
@@ -426,9 +426,9 @@
       "awards": ""
     },
     {
-      "slug": "t110370753",
       "name_zh": "張凱傑",
       "name_en": "",
+      "slug": "t110370753",
       "role": "undergrad",
       "title_zh": "專題生",
       "title_en": "",
@@ -443,9 +443,9 @@
       "awards": ""
     },
     {
-      "slug": "t110370733",
       "name_zh": "洪維佑",
       "name_en": "",
+      "slug": "t110370733",
       "role": "undergrad",
       "title_zh": "專題生",
       "title_en": "",
@@ -460,9 +460,9 @@
       "awards": ""
     },
     {
-      "slug": "t110370748",
       "name_zh": "王勤",
       "name_en": "",
+      "slug": "t110370748",
       "role": "undergrad",
       "title_zh": "專題生",
       "title_en": "",
@@ -477,9 +477,9 @@
       "awards": ""
     },
     {
-      "slug": "t110370754",
       "name_zh": "陳俊曄",
       "name_en": "",
+      "slug": "t110370754",
       "role": "undergrad",
       "title_zh": "專題生",
       "title_en": "",
